@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-08T16:43:43+09:00",
+ "run_at": "2026-12-09T06:59:19+09:00",
  "sources": {
   "kospi_index": {
    "ok": true,
@@ -34,7 +34,7 @@
   },
   "lev_etf": {
    "ok": true,
-   "last_date": "2026-12-08",
+   "last_date": "2026-12-09",
    "count": 14,
    "total_marcap_eok": 28977.0
   }
