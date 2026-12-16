@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T13:48:35+09:00",
+ "run_at": "2026-12-16T18:51:11+09:00",
  "sources": {
   "kospi_index": {
    "ok": true,
@@ -36,7 +36,7 @@
    "ok": true,
    "last_date": "2026-12-16",
    "count": 14,
-   "total_marcap_eok": 25086.0
+   "total_marcap_eok": 25191.0
   }
  }
 }
