@@ -1,17 +1,17 @@
 {
- "run_at": "2026-12-24T02:28:26+09:00",
+ "run_at": "2026-12-24T11:40:04+09:00",
  "sources": {
   "kospi_index": {
    "ok": true,
-   "last_date": "2026-12-23",
-   "first_date": "2014-10-06",
+   "last_date": "2026-12-24",
+   "first_date": "2014-10-07",
    "rows": 3000
   },
   "flows": {
    "ok": true,
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "first_date": "2016-05-13",
-   "rows": 2606,
+   "rows": 2607,
    "pages": 1,
    "total_pages": 27,
    "source": "finance.daum.net"
@@ -36,7 +36,7 @@
    "ok": true,
    "last_date": "2026-12-24",
    "count": 14,
-   "total_marcap_eok": 25365.0
+   "total_marcap_eok": 25535.0
   }
  }
 }
